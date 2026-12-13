@@ -10,6 +10,10 @@ Atlas is a polished, responsive travel discovery experience for curious people. 
 - A responsive layout, mobile navigation, and newsletter interaction.
 - A Node.js and Express API serving destination data, plus static frontend assets.
 
+- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjjcDXfI5weX9v5aiQ5st4EEouMRXDEAS1-DQ1jGmyqg&s=10"
+     alt="Image"
+     width="400">
+
 ## Run it locally
 
 **Requirements:** Node.js 18 or newer and npm.
@@ -32,8 +36,9 @@ atlas-world/
 │   └── styles.css     # Responsive editorial design system
 ├── server.js          # Express server and JSON API
 └── package.json
-```
 
+
+```
 The browser loads the page and asks `GET /api/destinations` for the destination catalog. Express filters the catalog through `?region=` and `?q=` query parameters, and also provides `GET /api/destinations/:id` and `GET /api/health`. The frontend applies category and saved-place views, while `localStorage` keeps favorites between visits. This keeps the demo simple to run while preserving a clear seam for a database or external travel service later.
 
 ## API examples
